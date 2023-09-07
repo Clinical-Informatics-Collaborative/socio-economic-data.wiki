@@ -1,8 +1,8 @@
 ### Welcome to the socio-economic-data wiki!
 
 # Overview
-Subproject1: Using social-eco data merging clinical data, focus on the geo spatial Choropleth map.
-Subproject2: Generating Synthetic clinical data from geographic point of view (Australia and North America)
+* Subproject1: Merging Socio-economic data with Clinical data and visualising it on a chloropleth map
+* Subproject2: Generating Synthetic clinical data from a geographic point of view (Australia and North America)
 
 # Subproject 1
 
