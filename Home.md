@@ -9,8 +9,6 @@ During our time as Clinical Dashboard student interns, we focused on 2 different
 
 # Sub-project 1
 
-This subproject aimed to find a way to seamlessly link socio-economic data to clinical data and visualize it. By utilizing languages and software commonly seen in the clinical research industry, we aimed to empower researchers, clinicians, and new student interns with a clean and user-friendly dashboard to gain insights into the relationship between socio-economic conditions and health outcomes. Our project focuses only on data in Australia; however, we hope that one day our project can be expanded to include other regions as well. 
-
 ### Previous experience
 
 Past team's work: url
