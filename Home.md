@@ -1,12 +1,13 @@
-### Welcome to the socio-economic-data wiki!
+### Welcome to the Clinical Dashboard Student Interns 2023 wiki!
 
-We've set up this wiki to help future student interns. 
+We've set up this wiki to hopefully help future student interns with coming up with their own projects or extending a currently existing one. 
 
 # Overview
-* Subproject1: Merging Socio-economic data with Clinical data and visualising it on a choropleth map
-* Subproject2: Generating Synthetic clinical data from a geographic point of view (Australia and North America)
+During our time as Clinical Dashboard student interns, we focused on 2 different sub-projects that go hand in hand. These sub-projects are:
+* **Sub-Project 1:** Merging Socio-economic data with Clinical data and visualizing it on a choropleth map
+* **Sub-Project 2:** Generating Synthetic clinical data from a geographic point of view (Australia and North America)
 
-# Subproject 1
+# Sub-project 1
 
 This subproject aimed to find a way to seamlessly link socio-economic data to clinical data and visualize it. By utilizing languages and software commonly seen in the clinical research industry, we aimed to empower researchers, clinicians, and new student interns with a clean and user-friendly dashboard to gain insights into the relationship between socio-economic conditions and health outcomes. Our project focuses only on data in Australia; however, we hope that one day our project can be expanded to include other regions as well. 
 
