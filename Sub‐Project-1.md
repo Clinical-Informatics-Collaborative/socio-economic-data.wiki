@@ -4,7 +4,16 @@ This subproject aimed to find a way to seamlessly link socio-economic data to cl
 
 # Planning this Project
 
+### Previous Works
+
+Past team's work: url
+Synthea wiki: url
+
 # Project Process
+## Communication channel
+To get help
+
+Weekly Technical and non-technical meetings with Supervisors
 
 ## Collecting Data
 
@@ -15,3 +24,9 @@ This subproject aimed to find a way to seamlessly link socio-economic data to cl
 ## Preprocessing and Analysis of Data
 
 # Conclusion and Recommendations
+
+
+Maybe not involve this part:
+(how we decide to choose these pl)
+Programming language: r, python
+The IDE: R studio, Jupyter notebook
