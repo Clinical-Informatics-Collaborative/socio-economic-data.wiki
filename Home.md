@@ -6,7 +6,3 @@ We've set up this wiki to hopefully help future student interns with coming up w
 During our time as Clinical Dashboard student interns, we focused on 2 different sub-projects that go hand in hand. These sub-projects are:
 * **Sub-Project 1:** Merging Socio-economic data with Clinical data and visualizing it on a choropleth map
 * **Sub-Project 2:** Generating Synthetic clinical data from a geographic point of view (Australia and North America)
-
-# Subproject 2
-
-Read through Synthe github, Modules
