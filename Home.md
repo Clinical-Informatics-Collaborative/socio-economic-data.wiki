@@ -1,4 +1,4 @@
-### Welcome to the Clinical Dashboard Student Interns 2023 wiki!
+**Welcome to the Clinical Dashboard Student Interns 2023 wiki!**
 
 We've set up this wiki to hopefully help future student interns with coming up with their own projects or extending a currently existing one. 
 
