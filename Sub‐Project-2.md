@@ -1,4 +1,5 @@
 # About this project
+Read through Synthe github, Modules
 
 # Planning this Project
 
@@ -11,3 +12,4 @@
 ## Project milestone 2
 
 # Conclusion and Recommendations
+
