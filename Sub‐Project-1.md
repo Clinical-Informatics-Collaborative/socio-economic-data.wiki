@@ -19,6 +19,9 @@ Weekly Technical and non-technical meetings with Supervisors
 
 ### Socio-economic Data
 
+Socio-economic data is collected from socio-economic indexes of areas (SEIFA) on Australian Bureau of Statistics (ABS) website. To prepare the data set and ensure its relevance with our project, it is essential to understand the concepts and explanatory contents on SEIFA data. Since we mainly use Python and R for programming, we need to convert the data set into required form to ensure its readibility. First, there are several sheets in SEIFA data file, we need to combine the useful information for our analysis from different sheets into one table. It can be done by spilting different sheets and read each sheet as a table in python, or manually modifying inside the CSV file. 
+
+Considering multiple socio-economic factors in the file, we decide to include relative socio-economic disadtange,relative advantage and disadtange, and economic resources later analysis. We do not need all these factors for data visualization, and it is up to later analysis and selection, so for now we can include as many as we want. In addition, since we mainly use Python and R as programming languages, CSV file would be a great choice to store the data. 
 
 ### Synthetic Clinical Data
 
