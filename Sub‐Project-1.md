@@ -13,7 +13,11 @@ Synthea wiki: url
 ## Communication channel
 To get help
 
-Weekly Technical and non-technical meetings with Supervisors
+Weekly Technical and non-technical meetings with Supervisors.
+
+Daily communications on Teams via Chat.
+
+Small group in-person meetings on campus. 
 
 ## Collecting Data
 
