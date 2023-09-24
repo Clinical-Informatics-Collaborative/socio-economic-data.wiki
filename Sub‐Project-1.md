@@ -23,8 +23,10 @@ Small group in-person meetings on campus.
 
 ### Socio-economic Data
 
-Socio-economic data is collected from socio-economic indexes of areas (SEIFA) on the Australian Bureau of Statistics (ABS) website. We aim to merge socioeconomic data with generated clinical data, and further apply this technique to other countries. Thus, while searching for SEIFA data, we need to find the data set based on postal areas, instead of SA2 which is commonly used on ABS and not applied in other countries. 
+Socio-economic data is collected from socio-economic indexes of areas (SEIFA) on the Australian Bureau of Statistics (ABS) website. 
+Link: https://www.abs.gov.au/websitedbs/censushome.nsf/home/seifa
 
+We aim to merge socioeconomic data with generated clinical data, and further apply this technique to other countries. Thus, while searching for SEIFA data, we need to find the data set based on postal areas, instead of SA2 which is commonly used on ABS and not applied in other countries. 
 
 To prepare the data set and ensure its relevance to our project, it is essential to understand the concepts and explanatory contents of SEIFA data. Since we mainly use Python and R for programming, we need to convert the data set into the required form to ensure its readability. 
 
