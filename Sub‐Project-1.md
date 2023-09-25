@@ -6,7 +6,6 @@ This subproject aimed to find a way to seamlessly link socio-economic data to cl
 
 ### Previous Works
 
-Past team's work: url
 Synthea wiki: url
 
 # Project Process
@@ -42,8 +41,13 @@ Second, considering multiple socio-economic factors in the file, we decided to i
 
 # Conclusion and Recommendations
 
+In Sub-Project 1, we successfully achieved our goal of seamlessly linking and visualizing socioeconomic data with clinical data.
+Our goal was to provide researchers, clinicians and new student interns with a clean and user-friendly dashboard for delving into the relationship between socioeconomic status and health outcomes. We focus on Australian data, but we hope to expand to other regions in the future. We were successful in obtaining Socio-Economic Index data (SEIFA data) from the Australian Bureau of Statistics (ABS) website. To suit our project needs, we processed and transformed the data as necessary to ensure its readability. We selected specific socio- economic factors for use in subsequent analysis and visualization. We plan to create choropleth maps using anxiety score and quartiles to visualize socioeconomic data. 
 
-Maybe not involve this part:
-(how we decide to choose these pl)
+While Sub-Project 1 has made good progress, we can further improve and expand the project. The first is to consider data diversity and consider including more socio-economic factors in the data analysis to gain more comprehensive insights. The second is that geographic scalability can be considered and consider how the project can be extended to other geographic areas to allow for cross-regional comparisons. The user feedback aspect could also be improved by collecting feedback from users to ensure that the dashboard meets their needs and that improvements are made in future projects. Overall, we look forward to expanding this project in the future to provide valuable insights to a wider range of researchers and decision-makers.
+
+
+Maybe not involve technical part:
+(how we decide to choose these platforms)
 Programming language: r, python
 The IDE: R studio, Jupyter notebook
