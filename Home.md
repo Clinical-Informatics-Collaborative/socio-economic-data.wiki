@@ -1,4 +1,4 @@
-**Welcome to the Clinical Dashboard Student Interns 2023 wiki!**
+**Welcome to the Clinical Dashboard Project 2023 wiki!**
 
 We've set up this wiki to help future student interns establish a clear goal and suitable project planning when doing their own projects or expanding current existing projects. Here we document how our team transitioned from being overwhelmed, to breaking down team roles, appearances of leadership to working together as a team to deal with unexpected and unexpected situations. You are welcome to contact us through Microsoft Teams. The specific contact information can be obtained from Mr. Rowlands.
 
@@ -10,10 +10,11 @@ During our time as Clinical Dashboard student interns, we focused on 2 different
 * **Sub-Project 1:** Merging Socio-economic data with Clinical data and visualizing it on a choropleth map
 * **Sub-Project 2:** Generating Synthetic clinical data from a geographic point of view (Australia and North America)
 
+
 Click here to see some helpful resources:
 - [Previous teams final presentation slides and recordings](https://figshare.com/projects/Clinical_Dashboards/163360)
 - [WEHI clinical dashboards project info](https://wehi-researchcomputing.github.io/student-clinical-dashboards)
-- [Sharepoint technical notes](https://wehieduau.sharepoint.com/sites/StudentInternGroupatWEHI/Shared%20Documents/Forms/AllItems.aspx?csf=1&web=1&e=nuYayz&cid=19b1b5ac%2D0223%2D4203%2Da521%2D4f50200c0188&FolderCTID=0x0120008FF8F20683AC284798EA496C639CC069&id=%2Fsites%2FStudentInternGroupatWEHI%2FShared%20Documents%2FClinical%20Dashboards%2F2023%20Semester%202%20Technical%20notes&viewid=afd55542%2D8e3a%2D4327%2D95f9%2D63450ae10d2a&noAuthRedirect=1)
+- [Clinical Dashboards' Sharepoint technical notes](https://wehieduau.sharepoint.com/sites/StudentInternGroupatWEHI/Shared%20Documents/Forms/AllItems.aspx?csf=1&web=1&e=nuYayz&cid=19b1b5ac%2D0223%2D4203%2Da521%2D4f50200c0188&FolderCTID=0x0120008FF8F20683AC284798EA496C639CC069&id=%2Fsites%2FStudentInternGroupatWEHI%2FShared%20Documents%2FClinical%20Dashboards%2F2023%20Semester%202%20Technical%20notes&viewid=afd55542%2D8e3a%2D4327%2D95f9%2D63450ae10d2a&noAuthRedirect=1)
 
 
 We chose to undertake this project because of the strong correlation between socio-economic factors and mental health. This project provides us with the opportunity to delve deeper into these complex relationships that can help improve mental health.
