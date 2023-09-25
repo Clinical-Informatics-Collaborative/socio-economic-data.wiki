@@ -13,6 +13,8 @@ During our time as Clinical Dashboard student interns, we focused on 2 different
 
 Click here to see some helpful resources:
 - [Previous teams final presentation slides and recordings](https://figshare.com/projects/Clinical_Dashboards/163360)
+- [Wiki format](https://github.com/WEHI-ResearchComputing/student_project_template/wiki/Onboarding-checklist-for-WEHI-Interns)
+- [Technical note format](https://github.com/Ryan-nd/Synthea-)
 - [WEHI clinical dashboards project info](https://wehi-researchcomputing.github.io/student-clinical-dashboards)
 - [Clinical Dashboards' Sharepoint technical notes](https://wehieduau.sharepoint.com/sites/StudentInternGroupatWEHI/Shared%20Documents/Forms/AllItems.aspx?csf=1&web=1&e=nuYayz&cid=19b1b5ac%2D0223%2D4203%2Da521%2D4f50200c0188&FolderCTID=0x0120008FF8F20683AC284798EA496C639CC069&id=%2Fsites%2FStudentInternGroupatWEHI%2FShared%20Documents%2FClinical%20Dashboards%2F2023%20Semester%202%20Technical%20notes&viewid=afd55542%2D8e3a%2D4327%2D95f9%2D63450ae10d2a&noAuthRedirect=1)
 
