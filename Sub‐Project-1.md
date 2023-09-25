@@ -30,9 +30,7 @@ Small group in-person meetings on campus.
 Socio-economic data is collected from socio-economic indexes of areas (SEIFA) on the Australian Bureau of Statistics (ABS) website. 
 Link: https://www.abs.gov.au/websitedbs/censushome.nsf/home/seifa 
 
-To prepare the data set and ensure its relevance to our project, it is essential to understand the concepts and explanatory contents of SEIFA data. First, we chose and combined the columns with the useful information for our analysis from different sheets into one table. 
-
-Second, considering multiple socio-economic factors in the file, we decided to include relative socio-economic disadvantage, relative advantage and disadvantage, and economic resources for later analysis. More, we chose to keep scores and deciles for measurements and plotting purposes. 
+To prepare the data set and ensure its relevance to our project, it is essential to understand the concepts and explanatory contents of SEIFA data. First, we chose and combined the columns with the useful information for our analysis from different sheets into one table. Second, considering multiple socio-economic factors in the file, we decided to include relative socio-economic disadvantage, relative advantage and disadvantage, and economic resources for later analysis. More, we chose to keep scores and deciles for measurements and plotting purposes. 
 
 ### Synthetic Clinical Data
 
