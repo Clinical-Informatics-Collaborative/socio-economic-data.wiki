@@ -1,6 +1,6 @@
 **Welcome to the Clinical Dashboard Student Interns 2023 wiki!**
 
-We've set up this wiki to hopefully help future student interns with coming up with their own projects or extending a currently existing one. 
+We've set up this wiki to help future student interns establish a clear goal and suitable project planning when doing their own projects or expanding current existing projects. Here we document how our team transitioned from being overwhelmed, to breaking down team roles, appearances of leadership to working together as a team to deal with unexpected and unexpected situations. You are welcome to contact us through Microsoft Teams. The specific contact information can be obtained from Mr. Rowlands.
 
 # Overview of the Challenge
 
