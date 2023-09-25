@@ -4,7 +4,8 @@ This subproject aimed to find a way to seamlessly link socio-economic data to cl
 
 # Planning this Project
 
-### Project-related resources
+## Project-related resources
+We've compiled some useful resources to read through that helps you get an idea of this sub-project.
 
 - [Synthea Github repo and wiki](https://github.com/synthetichealth/synthea)
 - [Synthea data and Australian demographic data we generated - synthea 2023 folder](https://wehieduau.sharepoint.com/sites/StudentInternGroupatWEHI/Shared%20Documents/Forms/AllItems.aspx?csf=1&web=1&e=nuYayz&cid=19b1b5ac%2D0223%2D4203%2Da521%2D4f50200c0188&FolderCTID=0x0120008FF8F20683AC284798EA496C639CC069&id=%2Fsites%2FStudentInternGroupatWEHI%2FShared%20Documents%2FClinical%20Dashboards%2Fsynthea%202023&viewid=afd55542%2D8e3a%2D4327%2D95f9%2D63450ae10d2a)
@@ -24,7 +25,7 @@ Small group in-person meetings on campus.
 
 ## Collecting Data
 
-### Socio-economic Data
+## Socio-economic Data
 
 Socio-economic data is collected from socio-economic indexes of areas (SEIFA) on the Australian Bureau of Statistics (ABS) website. 
 Link: https://www.abs.gov.au/websitedbs/censushome.nsf/home/seifa
@@ -37,9 +38,9 @@ First, there are several sheets in the SEIFA data file, we need to choose and co
 
 Second, considering multiple socio-economic factors in the file, we decided to include relative socio-economic disadvantage, relative advantage and disadvantage, and economic resources for later analysis. We do not need all these factors for data visualization, and it is up to later analysis and selection, so for now we can include as many as we want. Additionally, SEIFA data use a variety of measurements, such as scores, ranks, percentiles, and deciles. Since we aim to create a choropleth map that uses color variation for visualizing, I chose to keep scores and deciles for later analysis and visualization. In addition, since we mainly use Python and R as programming languages, CSV files would be a great choice to store the data. 
 
-
-
 ### Synthetic Clinical Data
+
+Since patient data is highly sensitive and confidential, we utilised a tool called SYNTHEA to generate synthetic patient data. SYNTHEA is an open-source synthetic patient report generator designed to create realistic but also diverse healthcare data to be used for analysis. This tool requires the user to change parameters relating to demographics and medical conditions to generate different patient reports. By using SYNTHEA to generate our dataset, we can avoid concerns surrounding real patient privacy and create a useful dataset that will bring insight to the project.
 
 ## Preprocessing and Analysis of Data
 
