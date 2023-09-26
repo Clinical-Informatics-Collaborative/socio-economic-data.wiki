@@ -24,3 +24,22 @@ Zizhuo Joly Lin
 
 ### July 20th
 
+Hi team,
+
+Please find below our weekly updates. 
+
+We agreed on anxiety disorders as our clinical data. We will start with household income as socioeconomic data and if we do it well, hopefully we can do another socioeconomic factor - the number of dependents. We will start to generaye the dataset in Australia and then do data mapping and visualizing on a map. After Sakshi and Alex are able to synthesize data in other countries, we will expand our merged data on the map. 
+
+Sakshi & Alex: Use Synthea to generate synthetic data on anxiety disorders in Australia 
+
+Joly: Research on statistics of Australian household income, data cleaning (SEIFA, ABS) 
+
+Stephanie: Research on anxiety disorder statistics in Australia, data cleaning (APA)
+
+
+Best, 
+
+Joly
+
+
+
