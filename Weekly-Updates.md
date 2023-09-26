@@ -42,4 +42,53 @@ Best,
 Joly
 
 
+### August 14 
+
+Hi team,
+
+Please find our weekly update below.
+Cindy: 
+
+• Learned the topic and did research. 
+
+• This week: aiming to get familiar with OMOP and Atlas to progress to the coding part.
+
+Sakshi: 
+
+• Set up Synthea and tried to generate data in Australia. 
+
+• This week: aiming to research and generate mental health data. 
+
+Alex:
+
+• Data Visualisation: need recommendation, since Rowland suggested that R Shiny is overkill for the project we are working on. 
+
+• This week: currently trying out Tableau and would like to get some help. 
+
+
+Sophia: 
+
+• Re-read the presentation slides, and searched for charts on the OMOP Common Data Model. 
+
+• This week: still learning OMOP to prepare to process data.
+
+Stephanie: 
+
+• Did research on other socio-economic factors that could affect mental health. 
+
+• This week: focus on SEIFA data and understand the features on the spreadsheet. 
+
+Joly: 
+
+• Missed a week and had a small group meeting to catch up on our process; continued to learn SEIFA data and household income Excel sheet
+
+• This week: aiming to understand and simplify data based on postcode. (I found the information in the spreadsheet pretty complicated, and need some guidance to interpret/process the information; hopefully will have more clues by this week, if not, I suggest using synthetic income data and moving on to data processing and visualization.) For visualization, I think a choropleth map would work, and will try to learn further. 
+
+
+Hope this makes things clear and see you all at the meeting tomorrow! 😄 
+
+Best, 
+Joly Lin
+
+
 
