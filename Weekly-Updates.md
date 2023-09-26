@@ -1,6 +1,6 @@
 Below are weekly update emails throughout this internship to help keep things on track among the team. 
 
-### 13/07 
+### July 13th 
 Please find our weekly update below.
 
 Alex Hung: 
@@ -21,3 +21,6 @@ The ongoing issue for us is to set up the platform and process more data. Since 
 
 Best,
 Zizhuo Joly Lin
+
+### July 20th
+
