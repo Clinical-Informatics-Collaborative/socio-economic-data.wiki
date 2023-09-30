@@ -117,25 +117,37 @@ Joly Lin
 Hi team, please find our weekly update below. 
 
 Alex:
+
 Generated synthetic dataset of patients in Melbourne
+
 Created a demo map showing statistics using R Shiny.
 
 Cindy：
+
 Summarized weekly tasks 
+
 Research on the Australian popular DA softwares used by Clinical;
+
 Research on how to apply the same data cleaning on different platforms;
+
 Writing the Python functions of drawing a choropleth map
 
 Joly: 
+
 Research on creating choropleth map: python (pandas), R (ggplot2), Tableau
+
 Basic function in python to generate map
+
 Use postcode to merge the socio-eco data with geographic regions
 
 Sakshi:
+
 Researched on module builder and synthea principles
 
 Sophia:
+
 Researching on the popular image/data software in clinical
+
 Precess to analyze and visualize medical image data using Matlab. And trying to use different feature extraction methods.
 
  
