@@ -231,3 +231,71 @@ Have a good week!
 Best,
 
 Zizhuo Lin BSc
+
+
+### September 19th 
+
+Hi Team, 
+
+Please find our weekly update below.
+
+Xingli: 
+
+• During this week, Xingli modified and updated the Choropleth map using Synthetic mental illness dataset and SEIFA dataset in python. Now the format of python data visualization is done, it will be further adjusted to align with the other software.
+
+• The detail task is: Discuss and tidy up SEIFA csv file format and work with Zizhuo; Replace the australia postal code in the Synthetic mental illness dataset after Sakshi generated the USA mental illness dataset and upload to Github; Define meaningful relationship/topic on data - Number of patient visits and severity of anxiety vary by gender, income(healthcare/) and region; Implement and document the final python choropleth map and upload to Github.
+
+• The error I faced this week is not too much since the basic format of the map is fixed while the team fixed the Synthea platform. I did face some problems mainly on creating the interactive map such as: the wrong data type of a filter condition, mismatched geopandas and folium library to create the interactive map, non-traceable data type when plotting the map. I’ll make a list and mention them in technical notes.
+
+Alex:
+
+• Worked out Nectar Cloud database
+
+• Work on wiki next week 
+
+Joly: 
+
+• Cleaned and modified SEIFA data to ensure its readability for python
+
+• Finished wiki for socioeco data part and continued on report 
+
+• Will work more on the report 
+
+Sakshi: 
+
+• Processed the patient data on Synthea 
+
+• Will work on wiki and presentation
+
+Stephanie: 
+
+• helped research the measures being used to determine severity of anxiety in Synthea
+
+• updated our GitHub wiki
+
+Sophia: 
+
+• finished some of the wiki parts and tried to use the template. 
+
+• Already started to write the presentation slides. 
+
+• Plan: finish wiki
+
+
+For all team members: 
+
+• continued to add on wiki, technical notes, and report (please note down your name and tidy up 😊)
+
+• start to prepare slides for your part and prepare the presentation.
+
+Link to wiki: [https://github.com/Clinical-Informatics-Collaborative/socio-economic-data/wiki](https://aus01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fgithub.com%2FClinical-Informatics-Collaborative%2Fsocio-economic-data%2Fwiki&data=05%7C01%7Clin.z%40wehi.edu.au%7Cfa01398513134b5f3dc508dbb8a91b65%7Caa7c72e2c5cf4a40a22aa585c04ca07c%7C0%7C0%7C638306808666111256%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=w2%2FhAAXsPvN8tUMWGSk0KYHT4oE6LOJj4uDroDFAgao%3D&reserved=0)
+
+Technical notes: [2023 Semester 2 Technical notes](https://aus01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwehieduau.sharepoint.com%2F%3Af%3A%2Fr%2Fsites%2FStudentInternGroupatWEHI%2FShared%2520Documents%2FClinical%2520Dashboards%2F2023%2520Semester%25202%2520Technical%2520notes%3Fcsf%3D1%26web%3D1%26e%3DnuYayz&data=05%7C01%7Clin.z%40wehi.edu.au%7Cfa01398513134b5f3dc508dbb8a91b65%7Caa7c72e2c5cf4a40a22aa585c04ca07c%7C0%7C0%7C638306808666111256%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=YGn6Rbzus767F24KYtOI3YGwc6hXOhvndDmTHGFbcU4%3D&reserved=0)
+
+We are almost there! 
+
+Have a great week! 
+
+Kind regards, 
+
+Zizhuo Lin BSc
