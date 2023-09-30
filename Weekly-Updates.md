@@ -42,7 +42,7 @@ Best,
 Joly
 
 
-### August 7
+### August 7th
 
 Ask: the project deadline VS the university last day 
 
@@ -53,13 +53,17 @@ Possible topics: Social-eco factors affect people’s behavior
 Goal: By this week Friday
 
 • Sakshi: We will have the usable Synthetic data (postcodes!)
+
 • Alex: Decide the DV tools and programing language (Rshiny…..)
+
 • Steph: Research the possibility of doing this topic: What social-eco factors will affect mental health?
+
 • Cindy: Learn the topic, Research on possible topics
+
 • Joly: on leave
 
 
-### August 14 
+### August 14th
 
 Hi team,
 
