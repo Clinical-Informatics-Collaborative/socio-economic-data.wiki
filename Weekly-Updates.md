@@ -187,6 +187,12 @@ Alex:
 
 Backup plan on the clinical data/ Deploy the cloud database/ Book room for next meeting
 
+Sakshi:
+
+Tried using synthea modules to check if they generated customised data for specified medical conditions (for default location). This did not work as expected so made another anxiety module to verify if there was an issue with the modules section. 
+
+Work on Australian data and normalisation.
+
 Everyone: 
 
 Team report on Sharepoint, (please tidy up your own format on Sharepoint) and write down your name on the part you write. 
@@ -194,5 +200,66 @@ Team report on Sharepoint, (please tidy up your own format on Sharepoint) and wr
 As the semester goes quickly, we are getting more packed and moving to the final stage of this internship soon. Good luck with all your study as well as our teamwork! 
 
 Kind regards,
+
+Zizhuo Lin BSc
+
+
+### September 12th 
+
+Morning team! Please find our weekly update below.
+
+• A summary of last week: 
+
+We have some issues with generating clinical synthetic data. The custom doesn't work on condition.csv; need to ask Rowland for an empty condition.csv 
+
+Didn't find an alternative choice for OMOP, we will use the default file
+
+The cloud database still waits for action; need access from WEHI on Nectar Cloud
+
+The Wiki page outline looks good! Need everyone to fill in their parts. 
+
+Starting our report, please tidy up when you work on it :) 
+
+• Plan for next week: 
+
+Team Members: Write technical notes and wiki for our own subtasks
+
+Asking for a WEHI slides theme - Presentation slides
+
+• Joly: 
+
+sending emails; instructions of SEIFA data for wiki and report; 
+
+any progress on Cloud database?- or write a report 
+
+• Sakshi: 
+
+Generated pre-processed demographics and postcodes file for Australia. Tried generating patient data which ran into a problem. Tried using synthea international's existing dataset for New Zealand to see whether that worked, which failed as well. 
+
+shift our research goal from Victoria to USA. 
+
+• Stephanie: 
+
+find timezone + hospital data to convert Synthea data into Australian demographic; 
+
+write up project process on wiki :)
+
+• Cindy: 
+
+find relationship on anxiety index and social-eco data (be meaningful)
+
+improvement on map after having the medical data 
+
+Sophia: 
+
+Keep writing the wiki and start Google slides (start with introduction on dataset and why we didn’t choose use OMOP and MATLAB)
+
+Link to wiki: [https://github.com/Clinical-Informatics-Collaborative/socio-economic-data/wiki](https://aus01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fgithub.com%2FClinical-Informatics-Collaborative%2Fsocio-economic-data%2Fwiki&data=05%7C01%7Clin.z%40wehi.edu.au%7C2020363b5f874b31175108dbb33c765b%7Caa7c72e2c5cf4a40a22aa585c04ca07c%7C0%7C0%7C638300844480767602%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=bRcW96fS8pf5lXALKEthqWWvP1F%2BGSnRTmK4hQImsfc%3D&reserved=0)
+
+Technical notes: [2023 Semester 2 Technical notes](https://aus01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwehieduau.sharepoint.com%2F%3Af%3A%2Fr%2Fsites%2FStudentInternGroupatWEHI%2FShared%2520Documents%2FClinical%2520Dashboards%2F2023%2520Semester%25202%2520Technical%2520notes%3Fcsf%3D1%26web%3D1%26e%3DnuYayz&data=05%7C01%7Clin.z%40wehi.edu.au%7C2020363b5f874b31175108dbb33c765b%7Caa7c72e2c5cf4a40a22aa585c04ca07c%7C0%7C0%7C638300844480767602%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=pILwbI170109DmYn7eVnYNrWQ9GHzufBci7FxQNtMW8%3D&reserved=0)
+
+Have a good week! 
+
+Best,
 
 Zizhuo Lin BSc
