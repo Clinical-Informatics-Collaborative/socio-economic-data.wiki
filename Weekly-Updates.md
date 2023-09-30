@@ -112,4 +112,40 @@ Best,
 Joly Lin
 
 
+### August 21st
+
+Hi team, please find our weekly update below. 
+
+Alex:
+Generated synthetic dataset of patients in Melbourne
+Created a demo map showing statistics using R Shiny.
+
+Cindy：
+Summarized weekly tasks 
+Research on the Australian popular DA softwares used by Clinical;
+Research on how to apply the same data cleaning on different platforms;
+Writing the Python functions of drawing a choropleth map
+
+Joly: 
+Research on creating choropleth map: python (pandas), R (ggplot2), Tableau
+Basic function in python to generate map
+Use postcode to merge the socio-eco data with geographic regions
+
+Sakshi:
+Researched on module builder and synthea principles
+
+Sophia:
+Researching on the popular image/data software in clinical
+Precess to analyze and visualize medical image data using Matlab. And trying to use different feature extraction methods.
+
+ 
+
+Link to wiki: [https://github.com/Clinical-Informatics-Collaborative/socio-economic-data/wiki](https://aus01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fgithub.com%2FClinical-Informatics-Collaborative%2Fsocio-economic-data%2Fwiki&data=05%7C01%7Clin.z%40wehi.edu.au%7C5875d2180dfc47f0b7b308dba2b7e79d%7Caa7c72e2c5cf4a40a22aa585c04ca07c%7C0%7C0%7C638282682991828519%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=MxoMmhOQEnxdfrg6cnNp87ToY%2By9sJvkpnkiQVmax%2BY%3D&reserved=0)
+
+Technical notes: [2023 Semester 2 Technical notes](https://aus01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwehieduau.sharepoint.com%2F%3Af%3A%2Fr%2Fsites%2FStudentInternGroupatWEHI%2FShared%2520Documents%2FClinical%2520Dashboards%2F2023%2520Semester%25202%2520Technical%2520notes%3Fcsf%3D1%26web%3D1%26e%3DnuYayz&data=05%7C01%7Clin.z%40wehi.edu.au%7C5875d2180dfc47f0b7b308dba2b7e79d%7Caa7c72e2c5cf4a40a22aa585c04ca07c%7C0%7C0%7C638282682991828519%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=k92vNkx83rZKgn55Xg7vTZKZKaal1Epf0D0BFuG7qT0%3D&reserved=0)
+
+
+Kind regards,
+
+Joly Lin
 
