@@ -167,31 +167,17 @@ Hi Team,
 
 We had a great catch-up in person among our small group, good to see you all. Please find our weekly update and plan below. 
 
-Ciyue: 
+Ciyue: Involved social-eco data, an Alternative choice, more search for OMOP
 
-Involved social-eco data, an Alternative choice, more search for OMOP
+Cindy: A more interactive map using Python, wrote technical notes on wiki
 
-Cindy: 
+Stephanie: Help Sakshi finalize the clinical data and link it to the clinical research 
 
-A more interactive map using Python, wrote technical notes on wiki
+Joly: Research on infrastructure, check if there's an existing one. 
 
-Stephanie: 
+Alex: Backup plan on the clinical data/ Deploy the cloud database/ Book room for next meeting
 
-Help Sakshi finalize the clinical data and link it to the clinical research 
-
-Joly:
-
-Research on infrastructure, check if there's an existing one. 
-
-Alex: 
-
-Backup plan on the clinical data/ Deploy the cloud database/ Book room for next meeting
-
-Sakshi:
-
-Tried using synthea modules to check if they generated customised data for specified medical conditions (for default location). This did not work as expected so made another anxiety module to verify if there was an issue with the modules section. 
-
-Work on Australian data and normalisation.
+Sakshi: Tried using synthea modules to check if they generated customised data for specified medical conditions (for default location). This did not work as expected so made another anxiety module to verify if there was an issue with the modules section. Next week: Work on Australian data and normalisation.
 
 Everyone: 
 
@@ -226,33 +212,15 @@ Team Members: Write technical notes and wiki for our own subtasks
 
 Asking for a WEHI slides theme - Presentation slides
 
-• Joly: 
+• Joly: sending emails; instructions of SEIFA data for wiki and report; any progress on Cloud database?- or write a report 
 
-sending emails; instructions of SEIFA data for wiki and report; 
+• Sakshi: Tried using synthea international's existing dataset for New Zealand to see whether that worked, which failed as well. Next week: shift our research goal from Victoria to USA. 
 
-any progress on Cloud database?- or write a report 
+• Stephanie: find timezone + hospital data to convert Synthea data into Australian demographic; write up project process on wiki :)
 
-• Sakshi: 
+• Cindy: find relationship on anxiety index and social-eco data (be meaningful); improvement on map after having the medical data 
 
-Generated pre-processed demographics and postcodes file for Australia. Tried generating patient data which ran into a problem. Tried using synthea international's existing dataset for New Zealand to see whether that worked, which failed as well. 
-
-shift our research goal from Victoria to USA. 
-
-• Stephanie: 
-
-find timezone + hospital data to convert Synthea data into Australian demographic; 
-
-write up project process on wiki :)
-
-• Cindy: 
-
-find relationship on anxiety index and social-eco data (be meaningful)
-
-improvement on map after having the medical data 
-
-Sophia: 
-
-Keep writing the wiki and start Google slides (start with introduction on dataset and why we didn’t choose use OMOP and MATLAB)
+Sophia: keep writing the wiki and start Google slides (start with introduction on dataset and why we didn’t choose use OMOP and MATLAB)
 
 Link to wiki: [https://github.com/Clinical-Informatics-Collaborative/socio-economic-data/wiki](https://aus01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fgithub.com%2FClinical-Informatics-Collaborative%2Fsocio-economic-data%2Fwiki&data=05%7C01%7Clin.z%40wehi.edu.au%7C2020363b5f874b31175108dbb33c765b%7Caa7c72e2c5cf4a40a22aa585c04ca07c%7C0%7C0%7C638300844480767602%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=bRcW96fS8pf5lXALKEthqWWvP1F%2BGSnRTmK4hQImsfc%3D&reserved=0)
 
