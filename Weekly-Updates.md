@@ -161,3 +161,26 @@ Kind regards,
 
 Joly Lin
 
+### September 5th
+
+Hi Team, 
+
+We had a great catch-up in person among our small group, good to see you all. Please find our weekly update and plan below. 
+
+Ciyue: Involved social-eco data, an Alternative choice, more search for OMOP
+
+Cindy: A more interactive map using Python, wrote technical notes on wiki
+
+Stephanie: Help Sakshi finalize the clinical data and link it to the clinical research 
+
+Joly: Research on infrastructure, check if there's an existing one. 
+
+Alex: Backup plan on the clinical data/ Deploy the cloud, (Database)/ Book room for next meeting
+
+Everyone: Team report on Sharepoint, (please tidy up your own format on Sharepoint) and write down your name on the part you write. 
+
+As the semester goes quickly, we are getting more packed and moving to the final stage of this internship soon. Good luck with all your study as well as our teamwork! 
+
+Kind regards,
+
+Zizhuo Lin BSc
