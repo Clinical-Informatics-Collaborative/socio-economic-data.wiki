@@ -241,7 +241,7 @@ Please find our weekly update below.
 
 Xingli: 
 
-• During this week, Xingli modified and updated the Choropleth map using Synthetic mental illness dataset and SEIFA dataset in python. Now the format of python data visualization is done, it will be further adjusted to align with the other software.
+• Modified and updated the Choropleth map using Synthetic mental illness dataset and SEIFA dataset in python. Now the format of python data visualization is done, it will be further adjusted to align with the other software.
 
 • The detail task is: Discuss and tidy up SEIFA csv file format and work with Zizhuo; Replace the australia postal code in the Synthetic mental illness dataset after Sakshi generated the USA mental illness dataset and upload to Github; Define meaningful relationship/topic on data - Number of patient visits and severity of anxiety vary by gender, income(healthcare/) and region; Implement and document the final python choropleth map and upload to Github.
 
@@ -280,7 +280,6 @@ Sophia:
 • Already started to write the presentation slides. 
 
 • Plan: finish wiki
-
 
 For all team members: 
 
