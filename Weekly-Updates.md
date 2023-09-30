@@ -41,6 +41,7 @@ Best,
 
 Joly
 
+
 ### August 7
 
 Ask: the project deadline VS the university last day 
@@ -62,6 +63,7 @@ Alex: Decide the DV tools and programing language (Rshiny…..)
 Steph: Research the possibility of doing this topic: What social-eco factors will affect mental health?
 Cindy: Learn the topic, Research on possible topics
 Joly: on leave
+
 
 ### August 14 
 
