@@ -298,3 +298,72 @@ Have a great week!
 Kind regards, 
 
 Zizhuo Lin BSc
+
+### September 26th
+
+Hi team, 
+
+Please find our weekly update below. 
+
+Xingli: 
+
+Debug on Python dashboard of data aggregating issue, wait to align to Alex after his R dashboard done
+
+Write wiki notes on Home and Sub-project 1, help Ciyue to paste her work on wiki due to her access problem
+
+Tidy up Sharepoint directory for our folder, for the reference on wiki and github
+
+Updates technical notes on Python map, losing the errors and bugs faced
+
+Updates README.md files on Github repo, including Synthea folder and Python dashboard folder
+
+Sort and summarize team weekly tasks
+
+Alex: 
+
+Got most of the cloud deployment script. Plan to push it to GitHub by this week.
+
+Working on some data issues when plotting on R shiny. Plan to debug and fix by this week.
+
+Ciyue: 
+
+Finished the overview section of the wiki (some of the challenges our group encountered & why we want to do this project).
+
+Updates on sub-project 1 and finished writing the technical notes. Also, add some details of our sub-project 2.
+
+This week: started to write oral presentation slides and outline.
+
+Joly: 
+
+Summarized and updated weekly plan for the team.
+
+Finished slides for SEIFA data part.
+
+Added more details on wiki and technical diary for socio-economic data. 
+
+This week: more contents on report and wiki prepare oral presentation.
+
+Sakshi: 
+
+Added technical notes to Synthea 2023 folder on teams
+
+This week: write on technical diary (Technical notes on Sharepoint) and report. 
+
+Stephanie: 
+
+To do: More details on wiki and technical diary (since Steph has been doing some research, it'd be. good to have them in technical notes 🙂 ). 
+
+Prepare slides and report. 
+
+Wiki: [https://github.com/Clinical-Informatics-Collaborative/socio-economic-data](https://aus01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fgithub.com%2FClinical-Informatics-Collaborative%2Fsocio-economic-data&data=05%7C01%7Clin.z%40wehi.edu.au%7C9ad2ae055e304d40cd3508dbbe3ca531%7Caa7c72e2c5cf4a40a22aa585c04ca07c%7C0%7C0%7C638312939894625007%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=js37TEKRUJ6zjauOY8l35P%2F7UJpgsW0ofoI55CoD7Jk%3D&reserved=0)
+
+Technical notes (You can find the technical diary in there): [2023 Semester 2 Technical notes](https://aus01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwehieduau.sharepoint.com%2F%3Af%3A%2Fr%2Fsites%2FStudentInternGroupatWEHI%2FShared%2520Documents%2FClinical%2520Dashboards%2F2023%2520Semester%25202%2520Technical%2520notes%3Fcsf%3D1%26web%3D1%26e%3DhY7mFD&data=05%7C01%7Clin.z%40wehi.edu.au%7C9ad2ae055e304d40cd3508dbbe3ca531%7Caa7c72e2c5cf4a40a22aa585c04ca07c%7C0%7C0%7C638312939894625007%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=uZG7q88ctyMJvg4OOVMxRcVJCkzti5y3dL1YKC8DLCM%3D&reserved=0)
+
+Well done team and we are almost there! 
+
+Hope everyone gets a chance to enjoy the uni break and get some work done too! 
+
+Best,
+Zizhuo Lin BSc
+RCP Intern 
+Research Computing Platform​​​​​​​
