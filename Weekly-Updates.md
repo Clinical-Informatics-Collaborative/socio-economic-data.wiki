@@ -367,3 +367,71 @@ Best,
 Zizhuo Lin BSc
 RCP Intern 
 Research Computing Platform​​​​​​​
+
+### October 3rd
+
+Hi Team,
+
+Please find our weekly update below.
+
+Xingli: 
+
+• Added more technical notes and continued to finalize them and the code part
+
+• Considering the meaningful topics based on the map that we can come up
+
+Alex: 
+
+•  Pushed the cloud deployment script to GitHub.
+
+•  Worked on some data issues when plotting on R shiny, debugging and fixing.
+
+Ciyue: 
+
+• Finished wiki on sub-project 2
+
+• Finalizing the slide, which includes background, data, conclusions, and challenges meet
+
+Joly:
+
+• Improved and modified technical notes after getting feedback
+
+• Tracked back the weekly updates emails from the start and added them to the wiki, will continue doing this for this week.
+
+• Added more details on slides, including more research and communications with Xingli on how we use SEIFA data
+
+• Continues to prepare presentation and to write report if needed 
+
+Sakshi: 
+
+• Tried to look for generating data for Philippines and still working on that. 
+
+• Continued adding stuff to the wiki and slides 
+
+Stephanie: 
+
+• Researched more into SYNTHEA documentation to help better explain the dataset being generated
+
+• Edited wiki with more information about our project process
+
+• Started editing presentation to give an overview of SYNTHEA
+
+For all team members: 
+
+• Need to finish wiki and technical notes and
+
+• And finalize the slides and get some feedback if you can.
+
+Wiki: [https://github.com/Clinical-Informatics-Collaborative/socio-economic-data](https://aus01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fgithub.com%2FClinical-Informatics-Collaborative%2Fsocio-economic-data&data=05%7C01%7Clin.z%40wehi.edu.au%7C9ad2ae055e304d40cd3508dbbe3ca531%7Caa7c72e2c5cf4a40a22aa585c04ca07c%7C0%7C0%7C638312939894625007%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=js37TEKRUJ6zjauOY8l35P%2F7UJpgsW0ofoI55CoD7Jk%3D&reserved=0)
+
+Technical notes (You can find the technical diary in there): [2023 Semester 2 Technical notes](https://aus01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwehieduau.sharepoint.com%2F%3Af%3A%2Fr%2Fsites%2FStudentInternGroupatWEHI%2FShared%2520Documents%2FClinical%2520Dashboards%2F2023%2520Semester%25202%2520Technical%2520notes%3Fcsf%3D1%26web%3D1%26e%3DhY7mFD&data=05%7C01%7Clin.z%40wehi.edu.au%7C9ad2ae055e304d40cd3508dbbe3ca531%7Caa7c72e2c5cf4a40a22aa585c04ca07c%7C0%7C0%7C638312939894625007%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=uZG7q88ctyMJvg4OOVMxRcVJCkzti5y3dL1YKC8DLCM%3D&reserved=0)
+
+As we are finishing up the final part of the internship, I hope that we keep up the good work! Thanks for everyone's efforts, and good luck with our presentation next week! 
+
+Have a good week.
+
+Best regards,
+
+Zizhuo Lin BSc
+RCP Intern 
+Research Computing Platform​​​​​​​
