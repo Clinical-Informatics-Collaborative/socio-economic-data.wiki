@@ -1,4 +1,5 @@
-Below are weekly update emails throughout this internship to help keep things on track among the team. 
+Below are weekly update emails throughout this internship, which help keep things on track among the team and supervisors. Being the one who sends weekly emails means you need to check in on each member every week. It can be done by taking notes during weekly meetings or private messaging individually. It is important to report everything fairly, respect every effect, and be inspiring. As shown below, the emails have been making progress in terms of giving more details and being structured. We hope you find this helpful and have a better insight into the project progress and team communication.
+
 
 ### July 13th 
 Please find our weekly update below.
