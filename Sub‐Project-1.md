@@ -40,7 +40,9 @@ Since patient data is highly sensitive and confidential, we utilized a tool call
 
 To prepare the data for modeling and visualization, it is important to access and preprocess geographical boundaries. There are ASB structure geographic units, including SA1, SA2, SA3, and SA4, as well as non-ABS structure units, such as postal areas, local government areas, suburbs and localities, etc. As for our project, we aim to produce final maps of Australia as well as other countries. We thus chose postcodes for geometry analysis. 
 
-For converting SA2 statistics into postcodes, this file would be helpful to do so. https://wehieduau.sharepoint.com/:x:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Clinical%20Dashboards/2023%20Semester%202%20Technical%20notes/SEIFA%20dataset/2022%20Locality%20to%202021%20SA2%20Coding%20Index.csv?d=wb7487dfe85484c46aded9f07def7a07a&csf=1&web=1&e=EVLi3u
+For converting SA2 statistics into postcodes, this file would be helpful to do so. 
+
+https://wehieduau.sharepoint.com/:x:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Clinical%20Dashboards/2023%20Semester%202%20Technical%20notes/SEIFA%20dataset/2022%20Locality%20to%202021%20SA2%20Coding%20Index.csv?d=wb7487dfe85484c46aded9f07def7a07a&csf=1&web=1&e=EVLi3u
 
 # Conclusion and Recommendations
 
