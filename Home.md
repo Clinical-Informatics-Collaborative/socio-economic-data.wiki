@@ -4,7 +4,7 @@ We've set up this wiki to help future student interns establish a clear goal and
 
 You are welcome to contact us through Microsoft Teams. The specific contact information can be obtained from Rowland.
 
-### Main Pages
+**Main Pages**
 1. [Onboarding Checklist for WEHI Intern](https://github.com/Clinical-Informatics-Collaborative/socio-economic-data/wiki/Onboarding-Checklist-for-WEHI-Interns)
 2. [General Overview of Clinical Dashboards Project](https://github.com/Clinical-Informatics-Collaborative/socio-economic-data/wiki/Overview-of-General-Clinical-Dashboards-Project) 
 3. [Overview of Sub-Project 1](https://github.com/Clinical-Informatics-Collaborative/socio-economic-data/wiki/Sub%E2%80%90Project-1:-Merging-Socio%E2%80%90Economic-and-Clinical-Data)
