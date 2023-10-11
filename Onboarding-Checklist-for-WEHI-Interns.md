@@ -1,4 +1,4 @@
-# Overall Subproject Checklist
+# Overall Project Checklist
 
 This is the checklist all interns should go through for either subproject in this intake's Clinical Dashboards project.
 
