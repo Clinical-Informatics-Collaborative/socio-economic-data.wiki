@@ -10,5 +10,5 @@ You are welcome to contact us through Microsoft Teams. The specific contact info
 3. [Overview of Sub-Project 1](https://github.com/Clinical-Informatics-Collaborative/socio-economic-data/wiki/4.-Sub%E2%80%90Project-1:-Merging-Socio%E2%80%90Economic-and-Clinical-Data)
 4. [Overview of Sub-Project 2](https://github.com/Clinical-Informatics-Collaborative/socio-economic-data/wiki/5.-Sub%E2%80%90Project-2:-Generating-Synthetic-Data)
 5. [Overview of Sub-project 3](https://github.com/Clinical-Informatics-Collaborative/socio-economic-data/wiki/6.-Sub%E2%80%90project-3:-Automation-Deployment-using-Ansible)
-6. [Dashboard Guidence](https://github.com/Clinical-Informatics-Collaborative/socio-economic-data/wiki/7.-Dashboard-Guidence)
+6. [Dashboard Guidence](https://github.com/Clinical-Informatics-Collaborative/socio-economic-data/wiki/7.-Dashboard-Guidance)
 7. [Weekly Updates from the Team](https://github.com/Clinical-Informatics-Collaborative/socio-economic-data/wiki/8.-Weekly-Updates)
